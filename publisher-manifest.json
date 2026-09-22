@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "da64f485ac7a05d6945997c7",
+  "owner": "hhhgjpduk",
+  "repo": "page-2437c923d1ea0780d2aa77ed",
+  "title": "YUKO冲浪室(YUKO)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "2437c923d1ea0780d2aa77ed",
+      "a": "YUKO冲浪室(YUKO)",
+      "b": "稳定全球clash加速器",
+      "entity": "YUKO冲浪室(YUKO)",
+      "brand": "YUKO冲浪室(YUKO)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f4e677e19c3e8eec446fbff6a1ccdb1c68046aea5f38a4f4e0d71e4e51926823",
+      "content": {
+        "primary_entity": "YUKO冲浪室(YUKO)",
+        "keyword1": "YUKO冲浪室(YUKO)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "Clash 客户端覆盖桌面、路由与移动端，按设备系统选择对应版本并导入订阅即可。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "根据设备数量、流量需求与预算挑选合适套餐，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，畅快连接",
+          "AI_DESCRIPTION": "，围绕稳定跨境网络访问提供多档套餐，基础版每月 100GB 流量支持 3 台设备，旗舰版 300GB 支持 5 台设备并含 IPLC 专线游戏优化，团队版 1000GB 支持 20 台设备，年付可享更低月均成本。",
+          "AI_FEATURES_INTRO": "从流量、设备数与订阅周期三个角度对比三档套餐，快速找到匹配日常场景的方案。",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按日常用量选择。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，覆盖个人到小型团队。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850。",
+          "AI_FEATURE_TITLE_1": "流量分档",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅导入，三步即可开始使用 YUKO 冲浪室的网络加速服务。",
+          "AI_GUIDE_TITLE": "三步上手流程",
+          "AI_HERO_INTRO": "YUKO 冲浪室提供多档网络加速套餐，覆盖基础浏览到团队协作场景，支持主流 Clash 客户端，按月付或年付灵活订阅。",
+          "AI_HERO_SUBTITLE": "多档套餐，稳定连接",
+          "AI_HIGHLIGHT_1": "基础版 100GB 流量，3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "团队版 1000GB，支持 20 台设备",
+          "AI_PLANS_INTRO": "三档套餐覆盖不同流量与设备规模，按年付可获得更优惠的月均价格，按需选择即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量与同时在线设备数量，在基础版、旗舰版与团队版之间选择合适档位。",
+          "AI_STEP_TEXT_2": "确认设备系统与 Clash 客户端版本符合要求，查看对应平台的导入说明。",
+          "AI_STEP_TEXT_3": "在客户端中导入订阅配置，保存后启用节点即可开始网络加速。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "YUKO 冲浪室加速服务",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量与 3 台设备适合轻度个人使用；旗舰版每月 300GB、5 台设备并含 IPLC 专线优化，适合多设备与游戏需求；团队版每月 1000GB、20 台设备与专属线路，适合小团队。",
+          "AI_FAQ_ANSWER_2": "基础版与旗舰版价格分别为 ¥15/月、¥35/月，年付对应 ¥150/年、¥350/年。月付适合短期体验，年付折算后每月支出更低。",
+          "AI_FAQ_ANSWER_3": "每档套餐写明同时在线设备数量：基础版 3 台、旗舰版 5 台、团队版 20 台。超出后需要升级套餐或管理当前在线设备。",
+          "AI_FAQ_ANSWER_4": "订阅导入方式依据所用客户端不同，选择对应系统版本后参考客户端内的订阅配置说明，将订阅地址填入即可拉取节点。",
+          "AI_FAQ_ANSWER_5": "年付方案按 ¥150/年、¥350/年、¥850/年结算，相比月付可以减少每月续费操作。团队版年付适合固定人数长期使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐分别适合什么使用场景？",
+          "AI_FAQ_QUESTION_2": "月付和年付价格差多少？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量是怎么限制的？",
+          "AI_FAQ_QUESTION_4": "订阅如何导入到客户端？",
+          "AI_FAQ_QUESTION_5": "年付方案适合哪些用户？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "wlxdy.cn",
+    "host": "wlxdy.cn"
+  },
+  "file_hashes": {
+    "index.html": "06b8593065ad1c7d0c42020acae51b3f43235de7af3b5b4aecc4cb7dbbc81cca",
+    "sitemap.xml": "a62f2b1de5a20328d20b71093289ab966b5298d6a68ce2f0a96c9519526ffb2d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9db640770bf54ba536802ada2af713202e1a61d2f899eec3ca08cc781140e48d",
+    "robots.txt": "645be35264ab2199c98e87f859d2d8688615276ff42c35ebc52b85e65879d161",
+    "48638b74aee83fb5ee6858bc0023541d.txt": "b8f644de6a495dda6c64abe8f5931f34b801b586728afb2f08eb4cb553786a9a"
+  },
+  "revision": "064b3d0e09156ce01908f3cce8cd0349ffdf5a7cd990396133110f025be512cd"
+}
